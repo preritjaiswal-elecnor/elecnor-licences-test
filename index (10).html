@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Licence Register · Elecnor ANZ</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2b2f35">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <img src="/logo.png" alt="Elecnor ANZ" class="logo">
+      <div class="top-actions">
+        <button id="themeBtn" class="icon-btn" data-action="theme" aria-label="Switch light or dark mode"></button>
+        <button id="whoBtn" class="signout" data-action="setName" title="Change the name shown in the Audit log"
+          style="background:none;border:0;font:inherit;font-size:16px;color:#fff;text-decoration:underline;cursor:pointer;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></button>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs" hidden>
+      <button class="tab" data-action="tab" data-tab="employees">Employees</button>
+      <button class="tab" data-action="tab" data-tab="licences">Licences</button>
+      <button class="tab" data-action="tab" data-tab="expiring">Expiring</button>
+      <button class="tab" data-action="tab" data-tab="audit">Audit</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="loading"><div class="spinner"></div><p>Opening the licence register...</p></div>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button class="close-btn" data-action="close" aria-label="Close">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>

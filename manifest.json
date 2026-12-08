@@ -1,0 +1,9 @@
+{
+  "name": "Elecnor ANZ Licence Register",
+  "short_name": "Licences",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#24272c",
+  "theme_color": "#2b2f35",
+  "icons": [{ "src": "/logo.png", "sizes": "512x512", "type": "image/png" }]
+}
